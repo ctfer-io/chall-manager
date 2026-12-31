@@ -31,7 +31,7 @@ RUN go build -cover \
 
 
 # Prod stage
-FROM pulumi/pulumi-go:3.282.0@sha256:7772d394ad681653de43c9555843946abce3499b59baefbc897627ef453eb17e
+FROM pulumi/pulumi-go:3.283.0@sha256:a0e31f53e518beae9520b445c5180a3541ef220697d4167fd174182d1ab2bec6
 RUN pulumi login --local
 COPY --from=builder /go/bin/chall-manager /chall-manager
 COPY ./gen ./gen
